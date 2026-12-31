@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://karankumar.me/sitemap.xml
+Sitemap: https://karanpage.vercel.app/sitemap.xml
